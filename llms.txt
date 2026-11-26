@@ -29,6 +29,7 @@
 - [App Store listing](https://apps.apple.com/app/apple-store/id6760083866?pt=128539137&mt=8&ct=web): download, ratings and full description
 - [How to free up iPhone storage from photos and videos](https://picbutler.com/guides/free-up-iphone-storage-photos/): see what takes the space, clear it biggest first, keep it from filling up again
 - [How to find duplicate and similar photos on iPhone](https://picbutler.com/guides/duplicate-photos-iphone/): what Apple's Duplicates album catches and what it misses
+- [Clever Cleaner alternative: an honest comparison](https://picbutler.com/alternatives/clever-cleaner/): price, weekly plan, tools and albums compared, and who should stay with each app
 - [Pricing](https://picbutler.com/pricing.md): plans and prices in plain text
 - [Press kit](https://picbutler.com/press/): facts, story, screenshots and icon
 - [Support](https://picbutler.com/support.html)
